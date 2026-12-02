@@ -1,7 +1,7 @@
 import operator
 
 input = []
-with open('day1_input.txt', 'r') as input_file:
+with open('input_files/day1_input.txt', 'r') as input_file:
     for line in input_file.readlines():
         input.append(int(line))
 
