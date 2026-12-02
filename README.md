@@ -5,4 +5,4 @@
 My Advent Of Code Solutions for 2026
 
 # Run Instructions
-For the code to run you need a directory called 'input_files' containing the input for each day in a file named 'day<x>_input.txt
+For the code to run you need a directory called 'input_files' containing the input for each day in a file named 'day\<x\>_input.txt'
