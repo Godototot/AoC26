@@ -19,12 +19,12 @@ def count_straight_squares(forrest):
                                 number_of_squares += 1
     return number_of_squares
 
-def count_rotated_squares(forrest):
+def count_all_squares(forrest):
     number_of_squares = 0
     for y, line in enumerate(forrest[:-1]):
         for x, point in enumerate(line[:-1]):
             if point:
-                for y2 in range(y+1, y+1+x):
+                for y2 in range(y, y+1+x):
                     if y2>=len(forrest):
                         break
                     for x2 in range(x+1, len(forrest[y2])):
@@ -40,4 +40,4 @@ def count_rotated_squares(forrest):
 
 raw_grid = open('input_files/day3_input.txt', 'r').readlines()
 print(count_straight_squares(transform_grid(raw_grid)))
-print(count_straight_squares(transform_grid(raw_grid))+count_rotated_squares(transform_grid(raw_grid)))
+print(count_all_squares(transform_grid(raw_grid)))
